@@ -373,20 +373,18 @@ Development notes for every entry in [`Episode-Idea-Notes.md`](Episode-Idea-Note
 **What canon already has**
 - **The city.** Tepenia's cultural and entertainment capital, "built purely for joy": jazz, casinos and Upper Earth tourism. It is likened to Las Vegas, Atlantic City, New Orleans and St. Petersburg in one, it is neutral ground, and it is destroyed in 2812 (GL Palmer City).
 - **The killing.** c. 2762, an Upper Earth diplomat (never named) denies a gynoid's personhood and tries to assault her, and she kills him in self-defense. This is Break into Three (SIP; SL `Storyline/Writers-Room-Hooks.md`).
-- **Akina (SE-031)** (SL `Characters.md`):
-  - Amicable and hospitable, with a sharp break into lethal decisiveness.
-  - She works in the nightlife economy and survives into the game's present.
-  - Her origin city is undecided: Zukelli (the leading candidate), Dumont d'Urville or Byrd.
+- **The gynoid: who she is is undetermined** (author, 2026-12-02). An earlier version of this note identified her as Akina (SE-031), with that character's temperament, work in the nightlife economy, survival into the game's present and origin-city candidates. Whether SE-031 is the gynoid is now unknown, so none of that is attached to the role unless she turns out to be.
   - The 50 years between the killing and the war are unwritten.
 - **"Solenne"** is a separate, unrelated Palmer City figure; keep her apart (SL `Characters.md`).
 
 **Gaps**
 - The casino, the security chief and the diplomat.
+- Who the gynoid is (author, 2026-12-02).
 - The legal aftermath.
 - Why the war takes 50 years to come.
 
 **Suggestions**
-- **Lead (new robot seed):** the casino's security chief, with **Akina** as co-lead.
+- **Lead (new robot seed):** the casino's security chief, with **the gynoid** as co-lead.
   - **Type:** 4w3, Sexual ("Competition").
   - **Baseline fear:** having no identity or personal significance.
   - *Hers:* that to the Upper Earth money that keeps her floor lit she is part of the décor, as fixed and unseen as the tables, and that she has started to believe it.
@@ -395,7 +393,7 @@ Development notes for every entry in [`Episode-Idea-Notes.md`](Episode-Idea-Note
   - The floor at full swing.
   - The diplomat: poised, cultivated, more interesting than the respectable people around him.
   - On orders, she pulls her people off his floor.
-  - Akina's night.
+  - The gynoid's night.
   - The footage that only she holds.
 - **Arc spine:**
   - **Lie:** "outdoing them proves I'm someone." **Need:** act from what she values, not from envy.
@@ -410,7 +408,7 @@ Development notes for every entry in [`Episode-Idea-Notes.md`](Episode-Idea-Note
 - **Guardrail:** keep the diplomat's nation unnamed, so that no single nation carries the war.
 
 **Conflicts to flag**
-- SL `Characters.md` calls Akina confirmed (2026-07-12), while SIP's Break into Three still calls her a "working title, not developer-confirmed."
+- ~~SL `Characters.md` calls Akina confirmed (2026-07-12), while SIP's Break into Three still calls her a "working title, not developer-confirmed."~~ **Resolved (author, 2026-12-02):** neither; who the gynoid is is undetermined.
 
 ---
 

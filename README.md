@@ -18,7 +18,7 @@ Episode outlines, the series bible, casting material, production material, and t
 
 | Folder | What it holds |
 |---|---|
-| `Storyline/` | The show's timeline and its beats; the Falkland Treaty as background (the show opens with the exiles' landing; the signing itself belongs to *The Saga of Maggie Aarden*); Amundsen Tower; the strongest dramatic material found so far (`Writers-Room-Hooks.md`); the weapons-and-tools philosophy; and episode ideas with their development notes |
+| `Storyline/` | The show's timeline and its beats; the Falkland Treaty as background (the show opens with the exiles' landing; the signing itself belongs to *The Saga of Maggie Aarden*); Amundsen Tower; the strongest dramatic material found so far (`Writers-Room-Hooks.md`); the weapons-and-tools philosophy; and episode ideas with their development notes; in `constraints/`, the plot constraint set (the conditions each beat must meet, not the beats themselves; very early, started 2026-12-02) |
 | `Worldspace/` | Characters; factions and religions; locations; robot biology and culture; core systems; and environment references for Concordia's districts and the Federation's cities, for scene and set planning |
 | `Reference/` | A map into the shared universe's source repos, and the facts most likely to matter for the show |
 

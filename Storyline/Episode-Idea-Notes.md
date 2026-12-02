@@ -31,7 +31,7 @@ A robot officer at the national border checkpoint deals with arrivals from Upper
 
 ### Palmer City Nights
 A crime story in the jazz-and-casino capital, with a robot casino security chief as the lead. It ends with the killing in Palmer City that sets off the Long Night War.
-- Ties in with Akina (SE-031) and the diplomat she kills in self-defense, c. 2762 (see `Writers-Room-Hooks.md`, "The Long Night War's actual spark").
+- Ties in with the gynoid (who she is is undetermined, author 2026-12-02) and the diplomat she kills in self-defense, c. 2762 (see `Writers-Room-Hooks.md`, "The Long Night War's actual spark").
 
 ### The Last Lift (2812)
 A robot stays behind to keep Amundsen Tower running so the evacuees can get out, until the Tower is destroyed.
