@@ -2,7 +2,7 @@
 
 2026-12-02. **Not the beats themselves.** These files hold only the *conditions* each beat must meet and the ones it must not, so that whatever event eventually fills a slot is guaranteed to fit the structure, the Second Interwar Period's canon, the Tepenian universe and the author's laws. No file here says what happens.
 
-**Stage: very early, formative.** So far there is only the foundation: the layers, the frame, the positions and the rules that hold across the whole series. No beat has its own constraints yet. Everything here is proposed until the author adopts it.
+**Stage: very early, formative.** There is the foundation (the layers, the frame, the positions, the rules that hold across the whole series), a first rudimentary set of constraints for the series' main beats, and the same for the era's own beat sheet. None of it is complete. Everything here is proposed until the author adopts it.
 
 Built with the **Plot Constraint Mapping** method (Derivation Mechanisms, `Stories/Plot_Constraints/Plot_Constraint_Mapping_Method.md`), the same way as the earlier constraint sets for the author's other works.
 
@@ -10,9 +10,10 @@ Built with the **Plot Constraint Mapping** method (Derivation Mechanisms, `Stori
 
 | File | Covers |
 |---|---|
-| `00-series.md` | The layers (Step 0), the protagonist and frame (Step 1), the positions table, the rules that hold everywhere in the series, and the open threads that block the beat-by-beat work |
+| `00-era.md` | The Second Interwar Period's own beat sheet: rules for the whole era and a first set per beat. **Not a layer of this show**; gathered here provisionally, its permanent home the author's call. Any work whose beat shares a point with an era beat must meet it there |
+| `00-series.md` | The layers (Step 0), the protagonist and frame (Step 1), the positions table, the rules that hold everywhere in the series, a first set for the series' beats (Opening Image, Theme Stated, Break into Two, Midpoint, Break into Three, Finale, Closing Image), and the open threads |
 
-Still to come, one small piece at a time: the load-bearing series beats (Break into Two, Midpoint, Break into Three), then the rest; the season and episode layers, once their shape is decided; character-arc constraints; and an analysis file for the investigation of the idea and for candidate events.
+Still to come, a little at a time: the series beats not yet covered (Catalyst, Debate, the Kick in the Shins, the B-Story, Bad Guys Close In, All Is Lost, the Dark Night of the Soul); more items on every beat as the era's details arrive; the season and episode layers, once their shape is decided; character-arc constraints; and an analysis file for the investigation of the idea and for candidate events.
 
 ## Tags
 
